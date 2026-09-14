@@ -207,7 +207,7 @@ OPEN_TO:   Generative AI Roles | AI/ML Engineer Internships | Full-Stack Roles
 <div align="center">
 
 <img height="165" src="https://github-readme-stats.vercel.app/api?username=Archana7224&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FFA3&icon_color=00FFA3&text_color=E6FFF5&ring_color=00FFA3" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Archana7224&hide_border=true&background=0D1117&stroke=00FFA3&ring=00FFA3&fire=00FFA3&currStreakLabel=00FFA3&sideLabels=E6FFF5&currStreakNum=E6FFF5&sideNums=E6FFF5&dates=E6FFF5" />
+<img height="165" src="https://streak-stats.demolab.com?user=Archana7224&hide_border=true&background=0D1117&stroke=00FFA3&ring=00FFA3&fire=00FFA3&currStreakLabel=00FFA3&sideLabels=E6FFF5&currStreakNum=E6FFF5&sideNums=E6FFF5&dates=E6FFF5" />
 
 <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Archana7224&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FFA3&text_color=E6FFF5" />
 
@@ -230,30 +230,6 @@ OPEN_TO:   Generative AI Roles | AI/ML Engineer Internships | Full-Stack Roles
 <div align="center">
 
 ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Archana7224&bg_color=0D1117&color=00FFA3&line=00FFA3&point=E6FFF5&area=true&hide_border=true)
-
-</div>
-
----
-
-### `$ ./summary_cards.sh --all`
-
-<div align="center">
-
-<img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Archana7224&theme=github_dark" />
-
-<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Archana7224&theme=github_dark" />
-<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Archana7224&theme=github_dark" />
-
-<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Archana7224&theme=github_dark" />
-<img width="45%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Archana7224&theme=github_dark" />
-
-</div>
-
----
-
-<div align="center">
-
-![Snake animation](https://raw.githubusercontent.com/Archana7224/Archana7224/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
