@@ -2,24 +2,26 @@
 
 [LinkedIn](https://linkedin.com/in/archananair-399bb0285) · [Email](mailto:nairarchana2004@gmail.com) · [LeetCode](https://leetcode.com/u/nairarchana2004/)
 
-## About Me
+![About Me](about.svg)
 
 I'm a final-year B.Tech CSE (AI & ML) student at Oriental Institute of Science & Technology, Bhopal, graduating June 2027. I like AI that does more than chat: agents that search, call tools and show up with the right context. I build the full-stack apps around them and contribute to open source.
 
-## Skills
+![Skills](skills.svg)
 
-- **Languages:** Python, C++, Java, JavaScript, SQL
-- **AI / ML:** LangChain, RAG, LLM Agents, MCP, PyTorch, TensorFlow, Hugging Face, LoRA/PEFT, Vector Databases
-- **Full Stack:** React, Node.js, Express, MongoDB, Django REST, JWT
-- **Tools:** Git, GitHub Actions, Playwright, Postman, Figma, VS Code
+| Area | Tools |
+|:--|:--|
+| **Languages** | `Python` `C++` `Java` `JavaScript` `SQL` |
+| **AI / ML** | `LangChain` `RAG` `LLM Agents` `MCP` `PyTorch` `TensorFlow` `Hugging Face` `LoRA/PEFT` `Vector DBs` |
+| **Full Stack** | `React` `Node.js` `Express` `MongoDB` `Django REST` `JWT` |
+| **Tools** | `Git` `GitHub Actions` `Playwright` `Postman` `Figma` `VS Code` |
 
-## Projects
+![Projects](projects.svg)
 
 - **Agentic RAG Resume Assistant:** A tool-calling agent that answers questions about my resume using semantic search and MCP.
 - **LLM-Powered Document Q&A:** A RAG pipeline with an optimized chunking strategy that reduced response latency.
 - **Full-Stack MERN Application:** A web app with a REST API, JWT authentication and scalable data models.
 
-## Experience
+![Experience](experience.svg)
 
 **Contributor, GirlScript Summer of Code** (May – Aug 2026)
 
@@ -33,7 +35,7 @@ I'm a final-year B.Tech CSE (AI & ML) student at Oriental Institute of Science &
 - Built responsive MERN screens and fixed critical front-end bugs in live projects
 - Designed high-fidelity Figma assets and took part in agile sprints
 
-## Achievements
+![Achievements](achievements.svg)
 
 - Presented a GPS-camera infrastructure monitoring system (SIH 2025) at CODE-2K26, OIST
 - Certificate of Merit in Time Series Analysis, IIT Guwahati
