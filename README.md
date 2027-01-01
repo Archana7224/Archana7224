@@ -1,14 +1,10 @@
-# Archana Nair
-
-**GenAI · Full Stack · Open Source**
+![Archana Nair, AI and full-stack developer building agentic systems](header.svg)
 
 [LinkedIn](https://linkedin.com/in/archananair-399bb0285) · [Email](mailto:nairarchana2004@gmail.com) · [LeetCode](https://leetcode.com/u/nairarchana2004/)
 
 ## About Me
 
-Final-year B.Tech CSE (AI & ML) student at Oriental Institute of Science & Technology, Bhopal, graduating June 2027. I build agentic AI systems and full-stack applications, and contribute to open source.
-
-Open to GenAI, AI/ML and Full-Stack roles.
+I'm a final-year B.Tech CSE (AI & ML) student at Oriental Institute of Science & Technology, Bhopal, graduating June 2027. I like AI that does more than chat: agents that search, call tools and show up with the right context. I build the full-stack apps around them and contribute to open source.
 
 ## Skills
 
